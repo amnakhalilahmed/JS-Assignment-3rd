@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Magic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎩📚🧙‍♂️ MathMagic</h1>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>🌟 Learn Math the Fun Way! 🌟</h2>
+            <p>Have fun learning counting, tables, and simple math with easy activities!</p>
+        </section>
+
+        <section class="activities">
+            <h2>Choose Your Activity</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>🔢 Counting</h3>
+                    <p>Practice counting numbers!</p>
+                    <button onclick="showActivity('counting')">
+                        Start Counting
+                    </button>
+                </div>
+
+                <div class="card">
+                    <h3>✖️ Tables</h3>
+                    <p>Learn multiplication tables!</p>
+                    <button onclick="showActivity('tables')">
+                        Learn Tables
+                    </button>
+                </div>
+
+                <div class="card">
+                    <h3>➕ Simple Math</h3>
+                    <p>Solve simple math questions!</p>
+                    <button onclick="showActivity('math')">
+                        Start Math
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="game" id="game">
+            <h2 id="activity-title">Let's Play Math!</h2>
+
+            <div id="question"></div>
+
+            <input type="number" id="answer"
+                placeholder="Enter your answer">
+
+            <button onclick="checkAnswer()">Submit</button>
+
+            <p id="result"></p>
+
+            <button onclick="nextQuestion()">Next Question</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>🎓 MathMagic - Learning is Fun!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
